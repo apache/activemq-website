@@ -9,6 +9,12 @@ Details of security problems fixed in released versions of Apache ActiveMQ 6.x a
 
 See the main [Security Advisories](../../security-advisories) page for details for other components and general information such as reporting new security issues.
 
+*   [CVE-2026-144427](../../security-advisories.data/CVE-2026-144427-announcement.txt) - Correction to the affected 5.x versions for CVE-2026-39304 (TLS 1.3 KeyUpdate denial of service)
+*   [CVE-2026-111822](../../security-advisories.data/CVE-2026-111822-announcement.txt) - Write access can persist after live ACL revocation
+*   [CVE-2026-111821](../../security-advisories.data/CVE-2026-111821-announcement.txt) - Oversized durable subscription identifiers can prevent KahaDB recovery
+*   [CVE-2026-108949](../../security-advisories.data/CVE-2026-108949-announcement.txt) - Memory leak on rejected temporary destination consumer requests
+*   [CVE-2026-108946](../../security-advisories.data/CVE-2026-108946-announcement.txt) - Incomplete validation of broker connection identifiers
+*   [CVE-2026-108500](../../security-advisories.data/CVE-2026-108500-announcement.txt) - Authorization bypass in LDAPAuthorizationMap
 *   [CVE-2026-74761](../../security-advisories.data/CVE-2026-74761-announcement.txt) - An authenticated client can spoof clientId when removing a durable topic subscription
 *   [CVE-2026-61487](../../security-advisories.data/CVE-2026-61487-announcement.txt) - Authorization bypass via temporary composite destinations
 *   [CVE-2026-59878](../../security-advisories.data/CVE-2026-59878-announcement.txt) - AMQP NIO negative frame size validation bypass leading to DoS

@@ -13,7 +13,7 @@ shortDescription: Various enhancements and fixes.
 Apache NMS.ActiveMQ {{ page.version }} was released on {{ page.release_date | date_to_string: "ordinal", "US" }}. This release includes several enhancements and bug fixes.
 
 This release addresses the following CVE:
-- [CVE-2026-103582](https://www.cve.org/CVERecord?id=CVE-2026-103582)
+- [CVE-2026-103582]({{ site.baseurl }}/security-advisories.data/CVE-2026-103582-announcement.txt)
 
 Download Here
 -------------
