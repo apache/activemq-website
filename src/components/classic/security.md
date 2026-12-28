@@ -9,7 +9,24 @@ Details of security problems fixed in released versions of Apache ActiveMQ 6.x a
 
 See the main [Security Advisories](../../security-advisories) page for details for other components and general information such as reporting new security issues.
 
+*   [CVE-2026-158212](../../security-advisories.data/CVE-2026-158212-announcement.txt) - ConnectionId takeover kills connections before authentication completes
+*   [CVE-2026-155805](../../security-advisories.data/CVE-2026-155805-announcement.txt) - A producer can keep writing to a destination after its write permission was withdrawn
+*   [CVE-2026-154346](../../security-advisories.data/CVE-2026-154346-announcement.txt) - Write authorization bypass for composite destinations with SimpleAuthorizationMap
+*   [CVE-2026-154292](../../security-advisories.data/CVE-2026-154292-announcement.txt) - Blocking I/O transport does not enforce needClientAuth
+*   [CVE-2026-154290](../../security-advisories.data/CVE-2026-154290-announcement.txt) - Connector SSL context switched during administrative operation
+*   [CVE-2026-153094](../../security-advisories.data/CVE-2026-153094-announcement.txt) - Incorrect write authorization for wildcard destinations
+*   [CVE-2026-151882](../../security-advisories.data/CVE-2026-151882-announcement.txt) - Local transaction ids are not bound to the owning connection
+*   [CVE-2026-151800](../../security-advisories.data/CVE-2026-151800-announcement.txt) - Authenticated user can resolve other users' prepared XA transactions
+*   [CVE-2026-151796](../../security-advisories.data/CVE-2026-151796-announcement.txt) - Unlimited open transactions may exhaust the broker heap
+*   [CVE-2026-149146](../../security-advisories.data/CVE-2026-149146-announcement.txt) - Read authorization bypass in wildcard durable topic subscriptions
+*   [CVE-2026-149118](../../security-advisories.data/CVE-2026-149118-announcement.txt) - Unauthenticated remote code execution via WebSocket subprotocol handling
+*   [CVE-2026-149112](../../security-advisories.data/CVE-2026-149112-announcement.txt) - LDAP authentication bypass when the user search filter is missing or empty
+*   [CVE-2026-148989](../../security-advisories.data/CVE-2026-148989-announcement.txt) - TLS client authentication bypass following an initial handshake failure
+*   [CVE-2026-148953](../../security-advisories.data/CVE-2026-148953-announcement.txt) - Deserialization allowlist bypass via dynamic proxy interfaces
+*   [CVE-2026-148904](../../security-advisories.data/CVE-2026-148904-announcement.txt) - KahaDB durable subscription key collisions allow unauthorized subscription deletion and message disclosure
+*   [CVE-2026-147401](../../security-advisories.data/CVE-2026-147401-announcement.txt) - Unbounded OpenWire Throwable cause-chain recursion before authentication
 *   [CVE-2026-144427](../../security-advisories.data/CVE-2026-144427-announcement.txt) - Correction to the affected 5.x versions for CVE-2026-39304 (TLS 1.3 KeyUpdate denial of service)
+*   [CVE-2026-142467](../../security-advisories.data/CVE-2026-142467-announcement.txt) - Remote denial of service via multibyte durable subscription identifiers
 *   [CVE-2026-111822](../../security-advisories.data/CVE-2026-111822-announcement.txt) - Write access can persist after live ACL revocation
 *   [CVE-2026-111821](../../security-advisories.data/CVE-2026-111821-announcement.txt) - Oversized durable subscription identifiers can prevent KahaDB recovery
 *   [CVE-2026-108949](../../security-advisories.data/CVE-2026-108949-announcement.txt) - Memory leak on rejected temporary destination consumer requests
